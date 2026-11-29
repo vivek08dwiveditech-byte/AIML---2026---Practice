@@ -1,0 +1,15 @@
+*.pdf
+*.docx
+venv/
+.venv/
+__pycache__/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.zip
+*.m4a
+*.mp3
+*.wav
+Lecture*/*.ipynb_checkpoints/

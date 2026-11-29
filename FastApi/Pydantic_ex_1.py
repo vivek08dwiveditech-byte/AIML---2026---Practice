@@ -19,3 +19,5 @@ except ValidationError as e:
     print(f'Total no of error found: {e.error_count()}')
     for err in e.errors():
         print(f'field :{err['loc']}, type : {err['type']},message : {err['msg']}')
+
+#by Vivek dwivedi

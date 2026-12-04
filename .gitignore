@@ -13,3 +13,5 @@ __pycache__/
 *.mp3
 *.wav
 Lecture*/*.ipynb_checkpoints/
+GMT*
+myenv/
